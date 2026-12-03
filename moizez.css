@@ -194,3 +194,31 @@ ul p{
 #w:hover {
   font-size: 2.9rem;
 }
+.secP{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+}
+.secP div{
+    margin-left: 45vh;
+}
+.secP h6{
+    margin-bottom: 2%;
+    font-size: 1.3rem;
+    font-weight: normal;
+    padding: 0%;
+
+}
+.secP p{
+    margin: 0%;
+    font-size: small;
+    color: rgb(119, 118, 118);
+    padding: 0%;
+
+}
+#scrbl{
+    height: 25vh;
+    width: 1005;
+}
+    
