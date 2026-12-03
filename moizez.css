@@ -8,6 +8,15 @@ body{
     margin: 0vh;
     padding-top: 5.5vh;
 }
+img{
+     -webkit-user-drag: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;   
+    user-select: none; 
+}
+h2{
+     font-family: Arial, Helvetica, sans-serif;
+}
 p{
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -102,6 +111,7 @@ ul p{
 }
 
 .main img{
+    object-fit: cover;
     transition: transform 1s ease;
 }
 .main.hold{
@@ -201,7 +211,7 @@ ul p{
     width: 100vw;
 }
 .secP div{
-    margin-left: 45vh;
+    margin-left: 56.5vh;
 }
 .secP h6{
     margin-bottom: 2%;
@@ -217,8 +227,66 @@ ul p{
     padding: 0%;
 
 }
+.secP p:hover{
+    color: orangered;
+}
 #scrbl{
     height: 25vh;
-    width: 1005;
+    width: 100vw;
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;   
+    user-select: none; 
+}
+.things{
+    display: flex;
+    width: 100vw;
+    justify-content: flex-start;
+    align-items: end;
+}
+.things p{
+    margin-left: 8px;
+    font-size: 0.6rem;
+    color: grey;
+}
+.car{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+.car-item{
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.car img{
+    width: 98vw;
+    height: 95vh;
+    margin: 0 1vw;
+    padding: 0;
+    object-fit: cover;
+}
+.thing{
+    width: 100%;
+    background: none;
+    height: 1vh;
+    margin: 0%;
+    margin-left: 0vh;
+    background-image: url(images/0999E169-F1E2-4031-A47B-BABFDB732A0B.jpeg);
+}
+.thing h2{
+    margin: 0%;
+    margin-left: 2vh;
+    font-weight: normal;
+}
+#no{
+    width: 100%;
+    height: 1px;
+    flex: 0 0 1px;
+    margin: 0;
+    padding: 0%;
 }
     
