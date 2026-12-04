@@ -14,6 +14,13 @@ img{
     -moz-user-select: none;   
     user-select: none; 
 }
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+}
 h2{
      font-family: Arial, Helvetica, sans-serif;
 }
@@ -298,6 +305,155 @@ ul p{
     height: 1px;
     flex: 0 0 1px;
     margin: 0;
+    padding: 0%;
+}
+.about{
+    margin: 0% 2vh;
+    display: flex;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    justify-content: space-around;
+    padding: 0%;
+    transition: background-color 0.2s ease;
+}
+.about img{
+    margin-left:35vw;
+    height: 3rem;
+    transition: margin-left 0.3s ease;
+}
+.about button{
+    margin-right: 20vw;
+    border: none;
+    box-shadow: none;
+    background: none;
+}
+.about a{
+    color: black;
+    text-decoration: none;
+}
+.about:hover{
+    background-color: orangered;
+}
+.about:hover img{
+    margin-left: 40vw;
+}
+.black{
+    height: 90vh;
+    width: 100vw;
+    background-color: rgb(0, 0, 0,0.85);
+
+
+}
+.black h3{
+    color: rgb(251, 248, 248,0.9);
+}
+
+.big{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: row;
+height: auto;
+    width: 50vw;
+}
+.big p{
+
+    letter-spacing: 0cap;
+    color: rgb(254, 254, 254,0.9);
+    font-size: 15rem;
+    width: 50vw;
+    margin: 0;
+    
+    
+}
+#top{
+    font-size: xx-large;
+    align-items: end;
+    height: 10vh;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+}
+#bottom{
+    font-size: xx-large;
+    display: flex;
+    justify-content: end;
+    margin-top: 25vh;
+    margin: 20px;
+}
+#k{
+    transition: color 2s ease;
+    transition: margin 0.5s ease;
+    margin: 0%;
+
+}
+#e{
+    transition: color 2s ease;
+    transition: margin 0.5s ease;
+    margin: 0%;
+}
+#r{
+    text-decoration: none;
+   transition: color 2s ease;
+    transition: margin 0.5s ease;
+    margin: 0%;
+}
+#n{
+    transition: color 2s ease;
+    transition: margin 0.5s ease;
+    margin: 0%;
+}
+#i{
+    transition: color 2s ease;
+    transition: margin 0.5s ease;
+    margin: 0%;
+}
+#n2{
+    transition: color 2s ease;
+    transition: margin 0.5s ease;
+    margin: 0%;
+
+}
+#g{
+    transition: color 2s ease;
+    transition: margin 0.5s ease;
+    margin: 0%;
+
+}
+
+
+
+#k:hover{
+    color: orangered;
+    margin: 0% 15px;
+}
+#e:hover{
+    color: orangered;
+    margin: 0% 15px;
+}
+#r:hover{
+    color: orangered;
+    margin: 0% 15px;
+}
+#n:hover{
+    color: orangered;
+    margin: 0% 15px;
+}
+#i:hover{
+    color: orangered;
+    margin: 0% 15px;
+}
+#n2:hover{
+    color: orangered;
+    margin: 0% 15px;
+}
+#g:hover{
+    color: orangered;
+    margin: 0% 15px;
+}
+.black hr{
+    border: 0%;
+    margin: 0%;
     padding: 0%;
 }
     
