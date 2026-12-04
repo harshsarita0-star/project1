@@ -168,7 +168,7 @@ ul p{
     margin-right: 7vh;
 }
 .main img:hover{
-    transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition: transform 0.6s ease;
     transform: scale(1.3);
 }
 .w{
@@ -382,41 +382,41 @@ height: auto;
     margin: 20px;
 }
 #k{
-    transition: color 2s ease;
-    transition: margin 0.5s ease;
+    transition: color 0.4s ease,margin 0.5s ease;
+
     margin: 0%;
 
 }
 #e{
-    transition: color 2s ease;
-    transition: margin 0.5s ease;
+    transition: color 0.4s ease,margin 0.5s ease;
+
     margin: 0%;
 }
 #r1{
     text-decoration: none;
-   transition: color 2s ease;
-    transition: margin 0.5s ease;
+   transition: color 0.4s ease,margin 0.5s ease;
+
     margin: 0%;
 }
 #n{
-    transition: color 2s ease;
-    transition: margin 0.5s ease;
+    transition: color 0.4s ease,margin 0.5s ease;
+
     margin: 0%;
 }
 #i{
-    transition: color 2s ease;
-    transition: margin 0.5s ease;
+    transition: color 0.4s ease,margin 0.5s ease;
+
     margin: 0%;
 }
 #n2{
-    transition: color 2s ease;
-    transition: margin 0.5s ease;
+    transition: color 0.4s ease,margin 0.5s ease;
+
     margin: 0%;
 
 }
 #g{
-    transition: color 2s ease;
-    transition: margin 0.5s ease;
+    transition: color 0.4s ease,margin 0.5s ease;
+
     margin: 0%;
 
 }
@@ -456,4 +456,65 @@ height: auto;
     margin: 0%;
     padding: 0%;
 }
+.sL{
+    margin: 0% 2vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     
+}
+.sL a{
+    text-decoration: none;
+    color: black;
+}
+.sL img{
+    margin: 0%;
+    height: 2rem;
+}
+.sL{
+    list-style: none;
+}
+#first{
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+}
+#first h3{
+    letter-spacing: 0px;
+    transition: letter-spacing 0.6s ease,color 0.4s ease;
+    font-size: 4vh;
+}
+#first:hover h3{
+    text-decoration: wavy underline orangered;
+    letter-spacing: 2px;
+    color: orangered;
+}
+.L{
+    display: flex;
+    height: 75vh;
+    width: 98vw;
+    flex-direction: column-reverse;
+}
+
+.L h1{
+    font-weight: bolder;
+    letter-spacing: 0px;
+    font-size: 8vh;
+    margin: 0%;
+    margin-right: 20px;
+}
+#co{
+    color: orangered;
+}
+#po{
+    
+    font-size: small;
+    margin: 0% 2vw;
+    color: grey;
+}
+#ho{
+    border: none;
+    height: 1px;
+    background-color: gray;
+    margin: 0%;
+}
