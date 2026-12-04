@@ -239,6 +239,7 @@ ul p{
     user-select: none; 
 }
 .things{
+    height: 25vh;
     display: flex;
     width: 100vw;
     justify-content: flex-start;
@@ -250,6 +251,7 @@ ul p{
     color: grey;
 }
 .car{
+
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -258,7 +260,7 @@ ul p{
 .car-item{
     position: sticky;
     top: 0;
-    height: 100vh;
+    height: 85vh;
     display: flex;
     flex-direction: column;
 }
@@ -270,17 +272,26 @@ ul p{
     object-fit: cover;
 }
 .thing{
+    
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1%;
     width: 100%;
     background: none;
-    height: 1vh;
+    height: 15vh;
     margin: 0%;
     margin-left: 0vh;
     background-image: url(images/0999E169-F1E2-4031-A47B-BABFDB732A0B.jpeg);
+   
 }
 .thing h2{
     margin: 0%;
     margin-left: 2vh;
     font-weight: normal;
+}
+.thing p{
+    margin-right: 2vh;
+    font-size: xx-small;
 }
 #no{
     width: 100%;
